@@ -1,0 +1,5 @@
+fastapi
+httpx
+pytest
+numpy
+faiss-cpu==1.15.1
