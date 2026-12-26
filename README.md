@@ -40,3 +40,15 @@ Flow: sentence chunking → MiniLM embeddings → FAISS → optional cross-encod
     docker run -p 8000:7860 medical-rag
 
 On a host that builds from a Dockerfile (e.g. Render, Railway, Hugging Face Docker Spaces): push this folder to GitHub, create a Docker web service from it, set the health check to `/health`, and add any variables above as secrets. Allow about 1 GB RAM or more (estimate); 512 MB plans will likely run out of memory. Check each host's current pricing. If you set ANTHROPIC_API_KEY on a public URL, also set SERVICE_API_KEY.
+
+
+<img width="949" height="146" alt="image" src="https://github.com/user-attachments/assets/aca81cbd-b0ed-41d2-8371-96178a873858" />
+
+<img width="926" height="373" alt="image" src="https://github.com/user-attachments/assets/9b81b1d8-93cc-495a-885e-a35c932c1446" />
+
+<img width="906" height="438" alt="image" src="https://github.com/user-attachments/assets/1ef05e05-f58a-4a9c-9520-0753cb8eb0d1" />
+
+<img width="888" height="358" alt="image" src="https://github.com/user-attachments/assets/37f2e3b7-50a6-4e3d-812b-254af7da7b86" />
+
+
+
